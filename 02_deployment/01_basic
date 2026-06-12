@@ -1,0 +1,12 @@
+Suppose ther is computer(or a mobile) and a server and we need to request the server and get or fetch response from the server. This is done by the technology or package Express.
+ In server we need to constantly listen if any request came or not. this is done by express package.
+
+"/" -> home route (e.g. >> google.com)
+"/login" -> login setup 
+
+Now suppose we are sending get rewuest from computer to the server
+
+// npm init -> to initialize an application from node package manager (empty node application)
+
+//in scripts of package.json >>   "start": "node 02_deployment/index.js" 
+// we write it manually so that instead of writing "node 02_deployment/index.js"  in the terminal we can simply write npm run start

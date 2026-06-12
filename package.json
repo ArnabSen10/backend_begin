@@ -1,0 +1,16 @@
+{
+  "name": "backend-development",
+  "version": "1.0.0",
+  "description": "a basic app to deploy",
+  "license": "ISC",
+  "author": "Arnab Sen",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node 02_deployment/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}

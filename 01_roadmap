@@ -1,0 +1,26 @@
+// server is a software>> it can be in our mobile, computer
+//2 major components of Js
+// 1> a programming language e.g. java, js, php, c++
+// 2> a database e.g. mongo, mysql, sqlite, postgre
+// use of backend->> fetch the data or store the data
+ e.g. from frontend we will get the data then ask the databse if the data is correct or not if correct send response also if incorrect send response
+ in backend we write code different function for different calls, for /login there will be different function for /home there will be different, that function will interact with the database, and then give the response in api format can be in json, array, numbers, true or false.
+ this is the work of backend.
+
+while creating backend we will deal with three things >> data, file, Third Party(APIs)
+api is respose we give and also get response
+A js runtime environment>> Nodejs/ Deno/ Bun
+
+//File Structure
+//source folder> package.json, .env (readme, git,lint, prettier, etc.)
+index or main > entry point of the application (Database Connection as databse needs to be connected as soon as the app starts)
+APP > configurations, cookies
+Constants > enums( like in ticket booking only three choices are there window, aisle, side i.e. resticts the options,  DB_nmae)
+
+# directories
+DB > actual code that connects the database
+models> schema, structure of data
+controllers > all the functionality these are the functions that take data and processes it
+routes > /login is accepted but /logins is not accepted. these are defined in the routes folder
+middlewares > 
+utils > utilities, repeated functions are kept here

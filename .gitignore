@@ -1,0 +1,4 @@
+.env
+node_modules 
+# this node_modules can be brought by simply running npm start
+# here we keep those files that we dont want to push into github
